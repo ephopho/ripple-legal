@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ripple · Support</title>
+<style>
+  :root{ --rose:#F43F5E; --rose-deep:#E11D48; --ink:#1C1216; --muted:#6A585E; --faint:#A99AA0; --bg:#FBF6F7; --line:#EEDEE2; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+  body{ font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; -webkit-font-smoothing:antialiased; }
+  .nav{ display:flex; align-items:center; justify-content:space-between; max-width:820px; margin:0 auto; padding:20px 24px; }
+  .brand{ display:flex; align-items:center; gap:10px; font-weight:700; font-size:17px; letter-spacing:-0.3px; }
+  .nav a{ color:var(--muted); text-decoration:none; font-size:14px; font-weight:600; margin-left:20px; }
+  .nav a:hover{ color:var(--rose-deep); }
+  .hero{ background:linear-gradient(135deg,#FB7185,#E11D48); color:#fff; text-align:center; padding:60px 24px 72px; }
+  .hero .mark{ margin-bottom:18px; }
+  .hero h1{ font-size:38px; font-weight:800; letter-spacing:-1px; }
+  .hero p{ font-size:17px; opacity:.92; margin-top:8px; }
+  .wrap{ max-width:720px; margin:-40px auto 0; padding:0 24px 90px; }
+  .faq{ background:#fff; border:1px solid var(--line); border-radius:18px; padding:8px 24px; box-shadow:0 18px 50px rgba(190,18,60,.10); }
+  .item{ padding:20px 0; border-bottom:1px solid var(--line); }
+  .item:last-child{ border-bottom:none; }
+  .q{ font-size:17px; font-weight:800; letter-spacing:-0.3px; }
+  .a{ color:var(--muted); font-size:16px; margin-top:6px; }
+  .contact{ text-align:center; margin-top:40px; }
+  .contact a{ display:inline-block; background:var(--rose); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 28px; border-radius:999px; box-shadow:0 10px 24px rgba(244,63,94,.32); }
+  footer{ border-top:1px solid var(--line); text-align:center; padding:28px; color:var(--faint); font-size:13px; }
+  footer a{ color:var(--rose-deep); text-decoration:none; font-weight:600; }
+</style>
+</head>
+<body>
+  <nav class="nav">
+    <span class="brand">
+      <svg width="30" height="30" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="dropsup1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.72" stop-color="#FFF3F5"/><stop offset="1" stop-color="#FFDCE4"/></linearGradient></defs><path d="M50 23 C 50 23 32.8 46.3 32.8 56.6 C 32.8 66.6 40.5 74.4 50 74.4 C 59.5 74.4 67.2 66.6 67.2 56.6 C 67.2 46.3 50 23 50 23 Z" fill="url(#dropsup1)"/><ellipse cx="44.1" cy="50.8" rx="3.3" ry="5.7" transform="rotate(-24 44.1 50.8)" fill="#FFFFFF" opacity="0.65"/><path d="M 34 80.7 A 16 3.9 0 0 0 66 80.7" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M 22.7 81.8 A 27.3 6 0 0 0 77.3 81.8" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>
+      Ripple
+    </span>
+    <span><a href="privacy.html">Privacy</a><a href="support.html">Support</a></span>
+  </nav>
+
+  <header class="hero">
+    <div class="mark">
+      <svg width="64" height="64" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="dropsup2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.72" stop-color="#FFF3F5"/><stop offset="1" stop-color="#FFDCE4"/></linearGradient></defs><path d="M50 23 C 50 23 32.8 46.3 32.8 56.6 C 32.8 66.6 40.5 74.4 50 74.4 C 59.5 74.4 67.2 66.6 67.2 56.6 C 67.2 46.3 50 23 50 23 Z" fill="url(#dropsup2)"/><ellipse cx="44.1" cy="50.8" rx="3.3" ry="5.7" transform="rotate(-24 44.1 50.8)" fill="#FFFFFF" opacity="0.65"/><path d="M 34 80.7 A 16 3.9 0 0 0 66 80.7" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M 22.7 81.8 A 27.3 6 0 0 0 77.3 81.8" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>
+    </div>
+    <h1>Support</h1>
+    <p>Everything you need to make a ripple.</p>
+  </header>
+
+  <main class="wrap">
+    <div class="faq">
+      <div class="item"><div class="q">How is my impact calculated?</div><div class="a">Each action carries an approximate per-completion figure (kg CO₂e, liters of water, grams of waste) drawn from published averages. Ripple adds up what you log — all on your device. Figures are estimates for guidance, not precise measurements.</div></div>
+      <div class="item"><div class="q">Is my data private?</div><div class="a">Completely. Ripple has no accounts and makes no network requests — everything stays on your phone. See the <a href="privacy.html" style="color:var(--rose-deep);font-weight:600;text-decoration:none">privacy policy</a>.</div></div>
+      <div class="item"><div class="q">Do I need an internet connection?</div><div class="a">No. Ripple works fully offline, anywhere.</div></div>
+      <div class="item"><div class="q">How are my actions personalized?</div><div class="a">The 60-second quiz estimates where your footprint is highest, then ranks actions by impact, relevance to your hotspots, and effort — so your plan leads with high-impact, low-effort wins.</div></div>
+      <div class="item"><div class="q">How do I turn on reminders?</div><div class="a">Open the You tab and toggle “Daily reminder,” then pick morning, midday, or evening.</div></div>
+      <div class="item"><div class="q">How do I change my plan?</div><div class="a">Go to the Actions tab to add or remove actions, or retake the quiz from the You tab to rebuild your plan.</div></div>
+      <div class="item"><div class="q">How do I reset everything?</div><div class="a">You tab → “Reset all data.” This clears your footprint, plan, and logged impact on your device.</div></div>
+    </div>
+
+    <div class="contact">
+      <a href="mailto:h4g2y6ds1@mozmail.com">Email support</a>
+    </div>
+  </main>
+
+  <footer>
+    Ripple — small actions, measurable impact · <a href="privacy.html">Privacy</a>
+  </footer>
+</body>
+</html>
